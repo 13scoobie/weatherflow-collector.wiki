@@ -104,13 +104,13 @@ Files will be created in your current working directory that look something like
 ## Environmental flags
 ### Required minimum settings:
 | Command | Description | Value/Where to find |
-| --- | --- | --- |
+| --- | -------- | --- |
 | WEATHERFLOW_COLLECTOR_API_TOKEN | Your WeatherFlow API token | Obtained by signing in to the Tempest Web App and then going to [Settings -> Data Authorizations -> Create Token](https://tempestwx.com/settings/tokens) |
 | WEATHERFLOW_COLLECTOR_INFLUXDB_URL | URL for InfluxDB. | http://127.0.0.1:8086 or for local Docker use http://host.docker.internal:8086 |
 | WEATHERFLOW_COLLECTOR_INFLUXDB_TOKEN | Token for InfluxDB. | Obtained from [Load Data -> API Token](https://docs.influxdata.com/influxdb/cloud/admin/tokens/create-token/)|
 | WEATHERFLOW_COLLECTOR_INFLUXDB_ORG | Organization for InfluxDB. | Lux4rd0 |
 | WEATHERFLOW_COLLECTOR_INFLUXDB_BUCKET | Bucket for InfluxDB. | weatherflow |
-|
+
 ### Defaults:
 | Command | Description | Default Value |
 | --- | --- | --- |
@@ -223,7 +223,7 @@ Files will be created in your current working directory that look something like
 | WEATHERFLOW_COLLECTOR_LOGGER_CONSOLE_ENABLED | Enable console logger | True |
 | WEATHERFLOW_COLLECTOR_LOGGER_FILE_USE_COLOR_ENABLED | Enable color for file logger | False |
 | WEATHERFLOW_COLLECTOR_LOGGER_FILE_ENABLED | Enable file logger | False |
-|
+
 
 > [!IMPORTANT]
 > If a change is made to the location details of your WeatherFlow device (such as station name, public name, longitude, latitude, etc.) - please restart the docker container to pick up the changes.
