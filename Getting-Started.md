@@ -51,7 +51,7 @@ A minimal compose.yaml file would look like:
 
 Running `docker compose up -d` will spin up the WeatherFlow Collector container.
 
-If you want to run this as a docker run command, that would look like:
+#### `docker run`
 
     docker run -d \
       --name weatherflow-collector-lux4rd0 \
